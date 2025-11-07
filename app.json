@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Empowering the Nation",
+    "slug": "empowering-nation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#001489"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": { ggg
+      "supportsTablet": true,
+      "bundleIdentifier": "com.empoweringnation.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/logo.png",
+        "backgroundColor": "#001489"
+      },
+      "package": "com.empoweringnation.app"
+    },
+    "web": {
+      "favicon": "./src/assets/logo.png"
+    }
+  }
+}
